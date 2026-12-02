@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lofi-room-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lofi-room-light.svg" /><img alt="Lo-Fi Workspace — Theme Weather and Morocco Time" src="assets/lofi-room-dark.svg" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lofi-room-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lofi-room-light.svg" /><img alt="Lo-Fi Rainy Night Workspace" src="assets/lofi-room-dark.svg" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
 </p>
 
