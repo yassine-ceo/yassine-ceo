@@ -530,7 +530,7 @@
       <g transform="skewY(-2.8)">
         <text x="480" y="328" class="mono" font-size="6.1" font-weight="700" letter-spacing="1.2" fill="#38BDF8">MOROCCO</text>
         <circle cx="532" cy="325.5" r="1.9" fill="#22D3EE" opacity="0.92" />
-        <text id="morocco-clock" x="505" y="347.5" text-anchor="middle" class="mono" font-size="18.2" font-weight="800" letter-spacing="1" fill="#A5F3FC"><tspan id="clock-hh">19</tspan><tspan class="clock-colon">:</tspan><tspan id="clock-mm">07</tspan></text>
+        <text id="morocco-clock" x="505" y="347.5" text-anchor="middle" class="mono" font-size="18.2" font-weight="800" letter-spacing="1" fill="#A5F3FC"><tspan id="clock-hh">19</tspan><tspan class="clock-colon">:</tspan><tspan id="clock-mm">08</tspan></text>
       </g>
       <polygon points="478,297 508,295 492,327 475,328" fill="#FFFFFF" opacity="0.065" />
     </g>
