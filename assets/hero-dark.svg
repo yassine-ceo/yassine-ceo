@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 368" width="960" height="368" role="img" aria-label="Yassine Magnoune — Personal Technical Identity">
+  <defs>
+    <clipPath id="hero-frame-clip-dark">
+      <rect x="4" y="4" width="952" height="360" rx="16" />
+    </clipPath>
+    <pattern id="grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#26354D" opacity="0.55" />
+    </pattern>
+    <radialGradient id="grid-mask-dark-grad" cx="50%" cy="50%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18" />
+    </radialGradient>
+    <mask id="grid-mask-dark">
+      <rect x="0" y="0" width="960" height="368" fill="url(#grid-mask-dark-grad)" />
+    </mask>
+    <radialGradient id="amber-glow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.13" />
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="teal-glow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="grad-bar-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="50%" stop-color="#2DD4BF" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes slowSpin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes riseFlow {
+        from { stroke-dashoffset: 36; }
+        to { stroke-dashoffset: 0; }
+      }
+      .spin-ring {
+        transform-origin: 78px 132px;
+        animation: slowSpin 42s linear infinite;
+      }
+      .pulse-dot {
+        animation: pulseDot 2.4s ease-in-out infinite;
+      }
+      .flow-up {
+        stroke-dasharray: 5 7;
+        animation: riseFlow 1.8s linear infinite;
+      }
+      .flow-up-slow {
+        stroke-dasharray: 4 8;
+        animation: riseFlow 2.4s linear infinite;
+      }
+    </style>
+  </defs>
+
+  <!-- Clipped Inner Background + Top Accent Bar -->
+  <g clip-path="url(#hero-frame-clip-dark)">
+    <rect x="4" y="4" width="952" height="360" fill="#0F1520" />
+    <rect x="4" y="4" width="952" height="360" fill="url(#grid-dark)" mask="url(#grid-mask-dark)" />
+    <ellipse cx="145" cy="145" rx="190" ry="135" fill="url(#amber-glow-dark)" />
+    <ellipse cx="755" cy="195" rx="220" ry="150" fill="url(#teal-glow-dark)" />
+    <rect x="4" y="4" width="952" height="3.5" fill="url(#grad-bar-dark)" opacity="0.9" />
+  </g>
+  <!-- Crisp Rounded Outer Border -->
+  <rect x="4" y="4" width="952" height="360" rx="16" fill="none" stroke="#233046" stroke-width="1.25" />
+
+  <!-- Top Telemetry Header -->
+  <g transform="translate(30, 32)">
+    
+    <g>
+      <rect x="2.385" y="-8.615" width="9.23" height="9.23" rx="2"
+        fill="none" stroke="#F59E0B" stroke-width="1.45" opacity="0.92" />
+      <rect x="2.385" y="-8.615" width="9.23" height="9.23" rx="2"
+        transform="rotate(45 7 -4)"
+        fill="none" stroke="#2DD4BF" stroke-width="1.45" opacity="0.92" />
+      <circle cx="7" cy="-4" r="2.86" fill="none" stroke="#F8FAFC" stroke-width="1" opacity="0.3" />
+    </g>
+    <text x="24" y="0" class="mono" font-size="10.5" font-weight="600" letter-spacing="2" fill="#64748B">PERSONAL TECHNICAL DOSSIER  //  ID-01</text>
+  </g>
+  <g transform="translate(670, 32)">
+    <circle cx="0" cy="-3.5" r="3.5" fill="#2DD4BF" class="pulse-dot" />
+    <text x="12" y="0" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#94A3B8">SALÉ, MOROCCO  ·  34.05° N  6.80° W</text>
+  </g>
+  <line x1="30" y1="48" x2="930" y2="48" stroke="#1E293B" stroke-width="1" />
+
+  <!-- Left Identity Column -->
+  <!-- Bespoke Moroccan Zellige Compass Emblem -->
+  <g>
+    <circle cx="78" cy="132" r="40" fill="#141C2B" stroke="#233046" stroke-width="1.2" />
+    <circle cx="78" cy="132" r="35" fill="none" stroke="#233046" stroke-width="1" stroke-dasharray="2.5 5.5" class="spin-ring" />
+    
+    <g>
+      <rect x="60.96" y="114.96000000000001" width="34.08" height="34.08" rx="2"
+        fill="none" stroke="#F59E0B" stroke-width="1.45" opacity="0.92" />
+      <rect x="60.96" y="114.96000000000001" width="34.08" height="34.08" rx="2"
+        transform="rotate(45 78 132)"
+        fill="none" stroke="#2DD4BF" stroke-width="1.45" opacity="0.92" />
+      <circle cx="78" cy="132" r="10.56" fill="none" stroke="#F8FAFC" stroke-width="1" opacity="0.3" />
+    </g>
+    <!-- YM Geometric Ligature -->
+    <path d="M 67.5 124.5 L 72.5 132 L 77.5 124.5 M 72.5 132 L 72.5 139.5" fill="none" stroke="#F8FAFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M 80 139.5 L 80 124.5 L 84 131.5 L 88 124.5 L 88 139.5" fill="none" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <!-- Nameplate -->
+  <text x="138" y="102" class="mono" font-size="11" font-weight="600" letter-spacing="2.4" fill="#FBBF24">@YASSINE-CEO  ·  DIGITAL IDENTITY</text>
+  <text x="136" y="146" class="sans" font-size="40" font-weight="800" letter-spacing="1.8" fill="#F8FAFC">YASSINE</text>
+  <text x="138" y="182" class="sans" font-size="28" font-weight="600" letter-spacing="5.5" fill="#94A3B8">MAGNOUNE</text>
+
+  <!-- Editorial Technical Statement -->
+  <line x1="34" y1="210" x2="96" y2="210" stroke="#2DD4BF" stroke-width="2" stroke-linecap="round" />
+  <text x="34" y="236" class="sans" font-size="13.5" font-weight="600" fill="#F8FAFC">Grounded in core programming foundations (C, C#, Java, JavaScript).</text>
+  <text x="34" y="258" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">Currently learning modern web interfaces, PHP &amp; Laravel architecture,</text>
+  <text x="34" y="278" class="sans" font-size="13.5" font-weight="400" fill="#94A3B8">OOP design, relational SQL/MySQL data with PDO, REST APIs, and Git.</text>
+
+  <!-- Bottom Stratum Key Pills -->
+  <g transform="translate(34, 304)">
+    <rect x="0" y="0" width="222" height="28" rx="6" fill="#F59E0B" fill-opacity="0.10" stroke="#F59E0B" stroke-opacity="0.40" stroke-width="1" />
+    <rect x="10" y="9.5" width="9" height="9" rx="2" fill="#F59E0B" />
+    <text x="27" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="1" fill="#FBBF24">01 · FOUNDATIONS (4)</text>
+
+    <rect x="234" y="0" width="256" height="28" rx="6" fill="#2DD4BF" fill-opacity="0.10" stroke="#2DD4BF" stroke-opacity="0.40" stroke-width="1" />
+    <circle cx="248.5" cy="14" r="4.5" fill="#2DD4BF" class="pulse-dot" />
+    <text x="261" y="18" class="mono" font-size="10.5" font-weight="600" letter-spacing="1" fill="#5EEAD4">02 · CURRENTLY LEARNING (12)</text>
+  </g>
+
+  <!-- Right Panel: Kinetic Ascension Stack Blueprint -->
+  <g>
+    <rect x="548" y="68" width="382" height="266" rx="12" fill="#141C2B" stroke="#233046" stroke-width="1.2" />
+    
+    <g stroke="#64748B" stroke-width="1.2" fill="none" opacity="0.52">
+      <path d="M 556 84 L 556 76 L 564 76" />
+      <path d="M 914 76 L 922 76 L 922 84" />
+      <path d="M 556 318 L 556 326 L 564 326" />
+      <path d="M 914 326 L 922 326 L 922 318" />
+    </g>
+
+    <text x="568" y="92" class="mono" font-size="10" font-weight="600" letter-spacing="1.6" fill="#64748B">FIG. 01 // STACK TOPOLOGY</text>
+    <text x="910" y="92" text-anchor="end" class="mono" font-size="10" font-weight="600" letter-spacing="1" fill="#5EEAD4">ACTIVE</text>
+
+    <!-- Animated Vertical Signal Conduits -->
+    <line x1="623" y1="272" x2="623" y2="126" stroke="#233046" stroke-width="1.2" />
+    <line x1="739" y1="272" x2="739" y2="126" stroke="#233046" stroke-width="1.2" />
+    <line x1="855" y1="272" x2="855" y2="126" stroke="#233046" stroke-width="1.2" />
+
+    <line x1="623" y1="272" x2="623" y2="126" stroke="#2DD4BF" stroke-width="1.6" class="flow-up" opacity="0.78" />
+    <line x1="739" y1="272" x2="739" y2="126" stroke="#38BDF8" stroke-width="1.6" class="flow-up-slow" opacity="0.78" />
+    <line x1="855" y1="272" x2="855" y2="126" stroke="#F59E0B" stroke-width="1.6" class="flow-up" opacity="0.72" />
+
+    <!-- Layer 4: Web Client -->
+    <g transform="translate(566, 108)">
+      <rect x="0" y="0" width="346" height="40" rx="8" fill="#192336" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1" />
+      <text x="14" y="16" class="mono" font-size="9" font-weight="600" letter-spacing="1.4" fill="#5EEAD4">CLIENT</text>
+      <text x="14" y="31" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">HTML5   ·   CSS3   ·   JavaScript ES6+</text>
+      <text x="332" y="24" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">LEARNING</text>
+    </g>
+
+    <!-- Layer 3: API & Version Control -->
+    <g transform="translate(566, 160)">
+      <rect x="0" y="0" width="346" height="40" rx="8" fill="#192336" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.1" />
+      <text x="14" y="16" class="mono" font-size="9" font-weight="600" letter-spacing="1.4" fill="#38BDF8">API &amp; VCS</text>
+      <text x="14" y="31" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">REST APIs   ·   Git   ·   GitHub</text>
+      <text x="332" y="24" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">LEARNING</text>
+    </g>
+
+    <!-- Layer 2: Server, OOP & Data -->
+    <g transform="translate(566, 212)">
+      <rect x="0" y="0" width="346" height="40" rx="8" fill="#192336" stroke="#2DD4BF" stroke-opacity="0.42" stroke-width="1.1" />
+      <text x="14" y="16" class="mono" font-size="9" font-weight="600" letter-spacing="1.4" fill="#5EEAD4">SERVER &amp; DATA</text>
+      <text x="14" y="31" class="sans" font-size="12.5" font-weight="600" fill="#F8FAFC">PHP · Laravel · OOP · PDO · MySQL · SQL</text>
+      <text x="332" y="24" text-anchor="end" class="mono" font-size="9.5" fill="#64748B">LEARNING</text>
+    </g>
+
+    <!-- Conduit Bridge Indicator -->
+    <circle cx="623" cy="263" r="3" fill="#F59E0B" />
+    <circle cx="739" cy="263" r="3" fill="#F59E0B" />
+    <circle cx="855" cy="263" r="3" fill="#F59E0B" />
+
+    <!-- Layer 1 (Base Plate): Foundations -->
+    <g transform="translate(566, 272)">
+      <rect x="0" y="0" width="346" height="46" rx="8" fill="#F59E0B" fill-opacity="0.12" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1.3" />
+      <text x="14" y="17" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#FBBF24">PROGRAMMING FOUNDATIONS</text>
+      <text x="14" y="35" class="sans" font-size="13.5" font-weight="700" fill="#F8FAFC">C     ·     C#     ·     Java     ·     JavaScript</text>
+      <text x="332" y="26" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#FBBF24">CORE</text>
+    </g>
+  </g>
+</svg>
