@@ -1,22 +1,22 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lofi-room-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lofi-room-light.svg" /><img alt="Lo-Fi Rainy Night Workspace" src="assets/lofi-room-dark.svg" width="404" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
+  <img alt="Lo-Fi Rainy Night Workspace" src="assets/lofi-room-dark.svg" width="404" />
+  <img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" />
 </p>
 
 <p align="center">
-  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-maroon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-maroon-light.svg" /><img alt="Contact" src="assets/btn-maroon-dark.svg" width="164" /></picture></a>
+  <a href="mailto:yassine.ceo@gmail.com"><img alt="Contact" src="assets/btn-maroon-dark.svg" width="164" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" /></picture></a>
+  <a href="https://github.com/yassine-ceo?tab=repositories"><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" /></a>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foundations-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-foundations-light.svg" /><img alt="Foundations" src="assets/card-foundations-dark.svg" width="302" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-backend-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-backend-light.svg" /><img alt="Backend, OOP and Relational Data" src="assets/card-backend-dark.svg" width="506" /></picture>
+  <img alt="Foundations" src="assets/card-foundations-dark.svg" width="302" />
+  <img alt="Backend, OOP and Relational Data" src="assets/card-backend-dark.svg" width="506" />
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-frontend-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-frontend-light.svg" /><img alt="Web Interface and Client" src="assets/card-frontend-dark.svg" width="490" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vcs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-vcs-light.svg" /><img alt="Version Control" src="assets/card-vcs-dark.svg" width="318" /></picture>
+  <img alt="Web Interface and Client" src="assets/card-frontend-dark.svg" width="490" />
+  <img alt="Version Control" src="assets/card-vcs-dark.svg" width="318" />
 </p>
 
 <br />
