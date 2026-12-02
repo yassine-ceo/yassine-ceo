@@ -14,9 +14,9 @@
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/bento-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/bento-light.svg" />
-    <img alt="Technical Foundations and Currently Learning Stack" src="assets/bento-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/grid-light.svg" />
+    <img alt="Technical Foundations and Currently Learning Stack" src="assets/grid-dark.svg" width="100%" />
   </picture>
 </div>
 
