@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 44" width="264" height="44" role="img" aria-label="Email yassine.ceo@gmail.com">
   <defs>
     <linearGradient id="btn-glint-light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0" />
-      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.20" />
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
     </linearGradient>
     <clipPath id="btn-clip-light">
       <rect x="1" y="1" width="262" height="42" rx="21" />
