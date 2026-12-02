@@ -14,7 +14,7 @@
         0% { transform: translateX(-140px) skewX(-20deg); }
         40%, 100% { transform: translateX(340px) skewX(-20deg); }
       }
-      .glint { animation: btnGlint 5.2s ease-in-out -1s infinite; }
+      .glint { will-change: transform; animation: btnGlint 5.2s ease-in-out -1s infinite; }
     </style>
   </defs>
   <g clip-path="url(#btn-clip-light)">

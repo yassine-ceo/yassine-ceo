@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 534 256" width="534" height="256" role="img" aria-label="Web Interface and Client">
+  <defs>
+    
+    <linearGradient id="bg-cfr-light" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#F1F5F9" />
+    </linearGradient>
+    <linearGradient id="rim-cfr-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0.06" />
+    </linearGradient>
+    <radialGradient id="spot-cfr-light" cx="75%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-cfr-light">
+      <rect x="2" y="2" width="530" height="252" rx="18" />
+    </clipPath>
+    <radialGradient id="sky-cfr-light" cx="82%" cy="65%" r="55%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F1F5F9" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ui-shimmer-cfr-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="ui-clip-cfr-light">
+      <rect x="272" y="92" width="242" height="134" rx="12" />
+    </clipPath>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes uiSweep {
+        0% { transform: translateX(-160px) skewX(-18deg); }
+        48%, 100% { transform: translateX(360px) skewX(-18deg); }
+      }
+      @keyframes floatBar {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-3px); }
+      }
+      @keyframes gridSlide {
+        0%, 100% { transform: translateX(0px); }
+        50% { transform: translateX(6px); }
+      }
+      .ui-sweep { will-change: transform; animation: uiSweep 5.5s ease-in-out -1.2s infinite; }
+      .float-ui { will-change: transform; animation: floatBar 4.5s ease-in-out infinite; }
+      .slide-block { will-change: transform; animation: gridSlide 4.5s ease-in-out infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-cfr-light)">
+    <rect x="2" y="2" width="530" height="252" fill="url(#bg-cfr-light)" />
+    <rect x="2" y="2" width="530" height="252" fill="url(#sky-cfr-light)" />
+  </g>
+  <rect x="2" y="2" width="530" height="252" rx="18" fill="none" stroke="url(#rim-cfr-light)" stroke-width="1.15" />
+
+  <text x="22" y="38" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#09090B">Web Interface &amp; Client</text>
+  
+    <g transform="translate(440, 19)">
+      <rect x="0" y="0" width="74" height="24" rx="6" fill="#EEF2FF" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1" />
+      <text x="37" y="15.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#4338CA">Learning</text>
+    </g>
+  <text x="22" y="61" class="sans" font-size="12.5" fill="#475569">Semantic markup, styling systems &amp; modern client JavaScript.</text>
+
+  <g transform="translate(22, 92)">
+    <rect x="0" y="0" width="234" height="39" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <text x="14" y="24" class="sans" font-size="13.5" font-weight="700" fill="#09090B">HTML5</text>
+    <text x="220" y="23.5" text-anchor="end" class="sans" font-size="11" fill="#64748B">Semantic markup</text>
+
+    <rect x="0" y="47" width="234" height="39" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <text x="14" y="71" class="sans" font-size="13.5" font-weight="700" fill="#09090B">CSS3</text>
+    <text x="220" y="70.5" text-anchor="end" class="sans" font-size="11" fill="#64748B">Layout &amp; styling</text>
+
+    <rect x="0" y="94" width="234" height="39" rx="9" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" />
+    <text x="14" y="118" class="sans" font-size="13.5" font-weight="700" fill="#09090B">JavaScript ES6+</text>
+    <text x="220" y="117.5" text-anchor="end" class="sans" font-size="11" fill="#64748B">Client logic</text>
+  </g>
+
+  <g>
+    <g clip-path="url(#ui-clip-cfr-light)">
+      <rect x="272" y="92" width="242" height="134" fill="#FFFFFF" />
+      <rect x="272" y="92" width="242" height="24" fill="#F8FAFC" />
+      <line x1="272" y1="116" x2="514" y2="116" stroke="#E2E8F0" stroke-width="1" />
+      <rect x="284" y="99" width="22" height="10" rx="2" fill="#F4F4F6" stroke="#E2E8F0" stroke-width="0.8" />
+      <rect x="314" y="99" width="136" height="10" rx="3" fill="#F4F4F6" stroke="#E2E8F0" stroke-width="0.8" />
+      <rect x="458" y="99" width="44" height="10" rx="3" fill="#0284C7" fill-opacity="0.22" />
+
+      <g class="float-ui">
+        <rect x="286" y="128" width="102" height="44" rx="7" fill="#F4F4F6" stroke="#E2E8F0" stroke-width="1" />
+        <rect x="296" y="138" width="38" height="6" rx="2" fill="#0284C7" opacity="0.7" class="slide-block" />
+        <rect x="296" y="150" width="76" height="5" rx="2" fill="#64748B" opacity="0.35" />
+        <rect x="296" y="159" width="56" height="5" rx="2" fill="#64748B" opacity="0.25" />
+
+        <rect x="396" y="128" width="104" height="84" rx="7" fill="#F4F4F6" stroke="#6366F1" stroke-opacity="0.35" stroke-width="1" />
+        <rect x="406" y="138" width="46" height="6" rx="2" fill="#6366F1" opacity="0.75" />
+        <rect x="406" y="152" width="84" height="24" rx="5" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+        <rect x="406" y="184" width="84" height="18" rx="5" fill="#0284C7" fill-opacity="0.18" />
+
+        <rect x="286" y="180" width="102" height="32" rx="7" fill="#F4F4F6" stroke="#E2E8F0" stroke-width="1" />
+        <rect x="296" y="191" width="62" height="5" rx="2" fill="#64748B" opacity="0.35" />
+        <rect x="296" y="200" width="40" height="4" rx="2" fill="#64748B" opacity="0.25" />
+      </g>
+
+      <rect x="272" y="92" width="90" height="134" fill="url(#ui-shimmer-cfr-light)" class="ui-sweep" />
+    </g>
+    <rect x="272" y="92" width="242" height="134" rx="12" fill="none" stroke="#E2E8F0" stroke-width="1" />
+  </g>
+</svg>

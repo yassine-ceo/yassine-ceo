@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 256" width="550" height="256" role="img" aria-label="Backend, OOP and Relational Data">
+  <defs>
+    
+    <linearGradient id="bg-cb-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13141A" />
+      <stop offset="100%" stop-color="#0A0B0F" />
+    </linearGradient>
+    <linearGradient id="rim-cb-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+    <radialGradient id="spot-cb-dark" cx="75%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0A0B0F" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-cb-dark">
+      <rect x="2" y="2" width="546" height="252" rx="18" />
+    </clipPath>
+    <linearGradient id="fiber-cb-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes fiberStream {
+        from { stroke-dashoffset: 84; }
+        to { stroke-dashoffset: 0; }
+      }
+      .fiber-a {
+        stroke-dasharray: 28 56;
+        stroke-linecap: round;
+        animation: fiberStream 1.8s linear infinite;
+      }
+      .fiber-b {
+        stroke-dasharray: 28 56;
+        stroke-linecap: round;
+        animation: fiberStream 1.8s linear -0.9s infinite;
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-cb-dark)">
+    <rect x="2" y="2" width="546" height="252" fill="url(#bg-cb-dark)" />
+    <rect x="2" y="2" width="546" height="252" fill="url(#spot-cb-dark)" />
+  </g>
+  <rect x="2" y="2" width="546" height="252" rx="18" fill="none" stroke="url(#rim-cb-dark)" stroke-width="1.15" />
+
+  <text x="22" y="38" class="sans" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#FAFAFA">Backend, OOP &amp; Relational Data</text>
+  
+    <g transform="translate(456, 19)">
+      <rect x="0" y="0" width="74" height="24" rx="6" fill="#1C1E2B" stroke="#8B5CF6" stroke-opacity="0.45" stroke-width="1" />
+      <text x="37" y="15.5" text-anchor="middle" class="mono" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#C4B5FD">Learning</text>
+    </g>
+  <text x="22" y="61" class="sans" font-size="12.5" fill="#A1A1AA">Server logic, MVC conventions, object design, SQL persistence &amp; APIs.</text>
+
+  <g transform="translate(22, 94)">
+    <path d="M 244 23 L 274 23" fill="none" stroke="#262936" stroke-width="1.6" />
+    <path d="M 244 23 L 274 23" fill="none" stroke="url(#fiber-cb-dark)" stroke-width="2.2" class="fiber-a" />
+
+    <path d="M 244 85 L 274 85" fill="none" stroke="#262936" stroke-width="1.6" />
+    <path d="M 244 85 L 274 85" fill="none" stroke="url(#fiber-cb-dark)" stroke-width="2.2" class="fiber-b" />
+
+    <path d="M 384 85 C 400 85, 400 23, 414 23" fill="none" stroke="#262936" stroke-width="1.5" />
+    <path d="M 384 85 L 414 85" fill="none" stroke="#262936" stroke-width="1.6" />
+    <path d="M 384 85 C 400 85, 400 23, 414 23" fill="none" stroke="url(#fiber-cb-dark)" stroke-width="2.2" class="fiber-a" />
+    <path d="M 384 85 L 414 85" fill="none" stroke="url(#fiber-cb-dark)" stroke-width="2.2" class="fiber-b" />
+
+    <rect x="0" y="0" width="117" height="46" rx="10" fill="#161821" stroke="#262936" stroke-width="1" />
+    <text x="14" y="21" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">PHP</text>
+    <text x="14" y="37" class="sans" font-size="10.5" fill="#71717A">Server script</text>
+
+    <rect x="127" y="0" width="117" height="46" rx="10" fill="#161821" stroke="#262936" stroke-width="1" />
+    <text x="141" y="21" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">Laravel</text>
+    <text x="141" y="37" class="sans" font-size="10.5" fill="#71717A">MVC framework</text>
+
+    <rect x="0" y="60" width="244" height="50" rx="10" fill="#161821" stroke="#262936" stroke-width="1" />
+    <text x="14" y="82" class="sans" font-size="11.5" font-weight="700" fill="#FAFAFA">Object-Oriented Programming (OOP)</text>
+    <text x="14" y="99" class="sans" font-size="10.5" fill="#71717A">Classes, encapsulation &amp; architecture</text>
+
+    <rect x="274" y="0" width="110" height="46" rx="10" fill="#161821" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="1.1" />
+    <text x="288" y="21" class="sans" font-size="13" font-weight="700" fill="#FAFAFA">REST APIs</text>
+    <text x="288" y="37" class="sans" font-size="10.5" fill="#71717A">HTTP &amp; JSON</text>
+
+    <rect x="274" y="60" width="110" height="50" rx="10" fill="#161821" stroke="#8B5CF6" stroke-opacity="0.38" stroke-width="1.1" />
+    <text x="288" y="82" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">PDO</text>
+    <text x="288" y="99" class="sans" font-size="10.5" fill="#71717A">Prepared access</text>
+
+    <rect x="414" y="0" width="94" height="46" rx="10" fill="#161821" stroke="#262936" stroke-width="1" />
+    <text x="428" y="21" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">SQL</text>
+    <text x="428" y="37" class="sans" font-size="10.5" fill="#71717A">Queries</text>
+
+    <rect x="414" y="60" width="94" height="50" rx="10" fill="#161821" stroke="#262936" stroke-width="1" />
+    <text x="428" y="82" class="sans" font-size="13.5" font-weight="700" fill="#FAFAFA">MySQL</text>
+    <text x="428" y="99" class="sans" font-size="10.5" fill="#71717A">Database</text>
+  </g>
+</svg>

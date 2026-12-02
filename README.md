@@ -1,24 +1,23 @@
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-line-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-line-light.svg" />
-    <img alt="Yassine" src="assets/hero-line-dark.svg" width="100%" />
-  </picture>
-</div>
-
 <p align="center">
-  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" /><img alt="yassine.ceo@gmail.com" src="assets/btn-email-dark.svg" width="264" height="44" /></picture></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" height="44" /></picture></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-intro-light.svg" /><img alt="Yassine" src="assets/hero-intro-dark.svg" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
 </p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/grid-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/grid-light.svg" />
-    <img alt="Technical Foundations and Currently Learning Stack" src="assets/grid-dark.svg" width="100%" />
-  </picture>
-</div>
+<p align="center">
+  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" /><img alt="yassine.ceo@gmail.com" src="assets/btn-email-dark.svg" width="264" /></picture></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" /></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-foundations-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-foundations-light.svg" /><img alt="Foundations" src="assets/card-foundations-dark.svg" width="302" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-backend-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-backend-light.svg" /><img alt="Backend, OOP and Relational Data" src="assets/card-backend-dark.svg" width="506" /></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-frontend-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-frontend-light.svg" /><img alt="Web Interface and Client" src="assets/card-frontend-dark.svg" width="490" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-vcs-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-vcs-light.svg" /><img alt="Version Control" src="assets/card-vcs-dark.svg" width="318" /></picture>
+</p>
 
 <br />
 
