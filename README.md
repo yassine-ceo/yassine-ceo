@@ -7,21 +7,9 @@
 </div>
 
 <p align="center">
-  <a href="mailto:yassine.ceo@gmail.com">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" />
-      <img alt="yassine.ceo@gmail.com" src="assets/btn-email-dark.svg" width="264" height="44" />
-    </picture>
-  </a>
+  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" /><img alt="yassine.ceo@gmail.com" src="assets/btn-email-dark.svg" width="264" height="44" /></picture></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/yassine-ceo?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" />
-      <img alt="Repositories" src="assets/btn-github-dark.svg" width="186" height="44" />
-    </picture>
-  </a>
+  <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" height="44" /></picture></a>
 </p>
 
 <div align="center">
