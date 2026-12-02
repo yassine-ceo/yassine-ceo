@@ -34,10 +34,10 @@
       <stop offset="70%" stop-color="#38BDF8" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="sig-grad-dark" x1="15%" y1="0%" x2="85%" y2="100%">
-      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.92" />
-      <stop offset="50%" stop-color="#8B5CF6" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.65" />
+    <linearGradient id="sig-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.75" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.95" />
     </linearGradient>
     <clipPath id="hero-clip-dark">
       <rect x="2" y="2" width="956" height="380" rx="20" />
@@ -73,27 +73,49 @@
         0%, 48% { opacity: 1; }
         52%, 100% { opacity: 0; }
       }
-      @keyframes drawFlourish {
-        0% { stroke-dashoffset: 1000; opacity: 0.15; }
-        12% { opacity: 1; }
+      @keyframes drawTrace {
+        0% { stroke-dashoffset: 1000; opacity: 0.2; }
+        10% { opacity: 1; }
         100% { stroke-dashoffset: 0; opacity: 1; }
       }
-      @keyframes drawFlourishGlow {
+      @keyframes drawTraceGlow {
         0% { stroke-dashoffset: 1000; opacity: 0; }
-        18% { opacity: 0.28; }
-        100% { stroke-dashoffset: 0; opacity: 0.22; }
+        15% { opacity: 0.26; }
+        100% { stroke-dashoffset: 0; opacity: 0.20; }
+      }
+      @keyframes dockFade {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
       }
       .beam-top { animation: topBeamSlide 5.2s cubic-bezier(0.4, 0, 0.2, 1) -2.1s infinite; }
-      .sig-draw {
+      .trace-a {
         stroke-dasharray: 1000;
         stroke-dashoffset: 1000;
-        animation: drawFlourish 1.9s cubic-bezier(0.22, 1, 0.36, 1) 0s 1 forwards;
+        animation: drawTrace 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0s 1 forwards;
       }
-      .sig-glow {
+      .trace-a-glow {
         stroke-dasharray: 1000;
         stroke-dashoffset: 1000;
-        animation: drawFlourishGlow 1.9s cubic-bezier(0.22, 1, 0.36, 1) 0s 1 forwards;
+        animation: drawTraceGlow 1.35s cubic-bezier(0.22, 1, 0.36, 1) 0s 1 forwards;
       }
+      .trace-b {
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 1000;
+        animation: drawTrace 1.45s cubic-bezier(0.22, 1, 0.36, 1) 0.28s 1 forwards;
+      }
+      .trace-b-glow {
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 1000;
+        animation: drawTraceGlow 1.45s cubic-bezier(0.22, 1, 0.36, 1) 0.28s 1 forwards;
+      }
+      .trace-c {
+        stroke-dasharray: 1000;
+        stroke-dashoffset: 1000;
+        animation: drawTrace 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.65s 1 forwards;
+      }
+      .dock-a { opacity: 0; animation: dockFade 0.35s ease-out 1.05s 1 forwards; }
+      .dock-b { opacity: 0; animation: dockFade 0.35s ease-out 1.35s 1 forwards; }
+      .dock-c { opacity: 0; animation: dockFade 0.35s ease-out 0.65s 1 forwards; }
       .sheen-move { animation: glassSweep 6.8s ease-in-out -1.4s infinite; }
       .active-band { animation: lineScan 7.2s ease-in-out infinite; }
       .caret { animation: caretBlink 1.15s steps(1) infinite; }
@@ -113,12 +135,24 @@
   <rect x="2" y="2" width="956" height="380" rx="20" fill="none" stroke="url(#rim-dark)" stroke-width="1.2" />
 
   <g>
-    <path d="M 271 101 C 282 107, 278 120, 250 123 C 188 128, 92 121, 38 129 C 18 132, 16 168, 20 198 C 24 226, 40 238, 92 238 C 182 238, 336 226, 428 238 C 464 243, 462 257, 412 257 C 332 257, 232 246, 152 250"
-      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-dark)" class="sig-glow" />
-    <path d="M 271 101 C 282 107, 278 120, 250 123 C 188 128, 92 121, 38 129 C 18 132, 16 168, 20 198 C 24 226, 40 238, 92 238 C 182 238, 336 226, 428 238 C 464 243, 462 257, 412 257 C 332 257, 232 246, 152 250"
-      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="sig-draw" />
-
     <text x="41" y="104" class="sans" font-size="68" font-weight="800" letter-spacing="-2.4" fill="url(#head-dark)">Yassine</text>
+
+    <path d="M 44 126 L 310 126 Q 320 126 320 116 L 320 110 Q 320 100 330 100 L 498 100"
+      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-dark)" class="trace-a-glow" />
+    <path d="M 44 126 L 310 126 Q 320 126 320 116 L 320 110 Q 320 100 330 100 L 498 100"
+      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="trace-a" />
+
+    <path d="M 45 282 L 45 262 Q 45 252 55 252 L 470 252 Q 480 252 480 242 L 480 176 Q 480 166 490 166 L 498 166"
+      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow-dark)" class="trace-b-glow" />
+    <path d="M 45 282 L 45 262 Q 45 252 55 252 L 470 252 Q 480 252 480 242 L 480 176 Q 480 166 490 166 L 498 166"
+      pathLength="1000" fill="none" stroke="url(#sig-grad-dark)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="trace-b" />
+
+    <path d="M 263 252 L 263 282"
+      pathLength="1000" fill="none" stroke="#8B5CF6" stroke-width="1.5" stroke-linecap="round" class="trace-c" />
+
+    <rect x="494.5" y="96.5" width="7" height="7" rx="1.8" fill="#38BDF8" class="dock-a" />
+    <rect x="494.5" y="162.5" width="7" height="7" rx="1.8" fill="#8B5CF6" class="dock-b" />
+    <rect x="260.5" y="249.5" width="5" height="5" rx="1.2" fill="#8B5CF6" class="dock-c" />
 
     <text x="44" y="164" class="sans" font-size="14.5" font-weight="400" fill="#A1A1AA">Core programming foundations across <tspan fill="#FAFAFA" font-weight="600">C, C#, Java, and JavaScript</tspan>.</text>
     <text x="44" y="189" class="sans" font-size="14.5" font-weight="400" fill="#A1A1AA">Currently learning web interfaces, PHP &amp; Laravel, OOP,</text>
