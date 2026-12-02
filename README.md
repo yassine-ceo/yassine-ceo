@@ -1,12 +1,15 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/poster-q22-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/poster-q22-light.svg" /><img alt="Welcome — Yassine" src="assets/poster-q22-dark.svg" width="404" /></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/lofi-room-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/lofi-room-light.svg" /><img alt="Lo-Fi Workspace — Morocco Time and Theme Weather" src="assets/lofi-room-dark.svg" width="812" /></picture>
 </p>
 
 <p align="center">
   <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-maroon-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-maroon-light.svg" /><img alt="Contact" src="assets/btn-maroon-dark.svg" width="164" /></picture></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" /></picture></a>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="448" /></picture>
 </p>
 
 <p align="center">
