@@ -664,7 +664,7 @@
       <rect x="334" y="10" width="102" height="22" rx="11" fill="#0B0F1D" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.42" stroke-width="0.9" />
       <circle cx="344" cy="21" r="2.2" fill="#22D3EE" />
       <text x="351" y="24" class="mono" font-size="6.8" font-weight="700" letter-spacing="0.8" fill="#94A3B8">MA</text>
-      <text id="morocco-clock" x="398" y="24.8" text-anchor="middle" class="mono" font-size="11.2" font-weight="800" letter-spacing="0.6" fill="#A5F3FC"><tspan id="clock-hh">19</tspan><tspan class="clock-colon">:</tspan><tspan id="clock-mm">27</tspan></text>
+      <text id="morocco-clock" x="398" y="24.8" text-anchor="middle" class="mono" font-size="11.2" font-weight="800" letter-spacing="0.6" fill="#A5F3FC"><tspan id="clock-hh">19</tspan><tspan class="clock-colon">:</tspan><tspan id="clock-mm">29</tspan></text>
     </g>
   </g>
   <rect x="2" y="2" width="444" height="336" rx="18" fill="none" stroke="url(#rim-lr-dark)" stroke-width="1.2" />
