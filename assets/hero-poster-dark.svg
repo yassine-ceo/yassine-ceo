@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 340" width="448" height="340" role="img" aria-label="Welcome — Yassine">
+  <defs>
+    
+    <linearGradient id="bg-hi-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#13141A" />
+      <stop offset="100%" stop-color="#0A0B0F" />
+    </linearGradient>
+    <linearGradient id="rim-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.17" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04" />
+    </linearGradient>
+    <radialGradient id="spot-hi-dark" cx="75%" cy="14%" r="65%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#0A0B0F" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="clip-hi-dark">
+      <rect x="2" y="2" width="444" height="336" rx="18" />
+    </clipPath>
+    <linearGradient id="head-hi-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#9CA3AF" />
+    </linearGradient>
+    <linearGradient id="echo-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="sig-hi-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#38BDF8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beam-hi-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ray1-hi-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="ray2-hi-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="art-glow-hi-dark" cx="73%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0A0B0F" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="wingA-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="wingB-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="facetL-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.06" />
+    </linearGradient>
+    <linearGradient id="facetR-hi-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.14" />
+    </linearGradient>
+    <linearGradient id="arc-hi-dark" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0.45" />
+    </linearGradient>
+    <linearGradient id="psheen-hi-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+      @keyframes drawLineOnce {
+        0% { transform: scaleX(0); opacity: 0.35; }
+        15% { opacity: 1; }
+        100% { transform: scaleX(1); opacity: 1; }
+      }
+      @keyframes beamSlide {
+        0% { transform: translateX(-200px); }
+        100% { transform: translateX(480px); }
+      }
+      @keyframes posterSheen {
+        0% { transform: translateX(-220px) skewX(-22deg); }
+        45%, 100% { transform: translateX(620px) skewX(-22deg); }
+      }
+      @keyframes floatPrism {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-4px); }
+      }
+      .trace-once {
+        transform-origin: 28px 163px;
+        will-change: transform, opacity;
+        animation: drawLineOnce 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0s 1 forwards;
+      }
+      .beam-top {
+        will-change: transform;
+        animation: beamSlide 4.8s cubic-bezier(0.4, 0, 0.2, 1) -1.4s infinite;
+      }
+      .sheen-sweep {
+        will-change: transform;
+        animation: posterSheen 7.2s ease-in-out -1.8s infinite;
+      }
+      .prism-float {
+        will-change: transform;
+        animation: floatPrism 5.6s ease-in-out infinite;
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#clip-hi-dark)">
+    <rect x="2" y="2" width="444" height="336" fill="url(#bg-hi-dark)" />
+    <rect x="2" y="2" width="444" height="336" fill="url(#spot-hi-dark)" />
+    <rect x="2" y="2" width="444" height="336" fill="url(#art-glow-hi-dark)" />
+
+    <polygon points="180,2 372,2 192,338 22,338" fill="url(#ray1-hi-dark)" />
+    <polygon points="306,2 344,2 164,338 128,338" fill="url(#ray2-hi-dark)" />
+
+    <g stroke="#262936" stroke-width="0.9" opacity="0.42" fill="none">
+      <line x1="20" y1="2" x2="20" y2="338" />
+      <line x1="428" y1="2" x2="428" y2="338" />
+      <line x1="2" y1="74" x2="446" y2="74" />
+      <line x1="2" y1="286" x2="446" y2="286" />
+    </g>
+
+    <rect x="0" y="2" width="180" height="2" fill="url(#beam-hi-dark)" class="beam-top" />
+    <rect x="2" y="2" width="130" height="336" fill="url(#psheen-hi-dark)" class="sheen-sweep" />
+  </g>
+  <rect x="2" y="2" width="444" height="336" rx="18" fill="none" stroke="url(#rim-hi-dark)" stroke-width="1.15" />
+
+  <g transform="translate(28, 42)">
+    <rect x="0" y="0" width="14" height="2.2" rx="1" fill="#38BDF8" />
+    <rect x="0" y="5" width="9" height="2.2" rx="1" fill="#8B5CF6" />
+    <rect x="0" y="10" width="5" height="2.2" rx="1" fill="#71717A" />
+    <text x="24" y="10" class="mono" font-size="11.5" font-weight="700" letter-spacing="4.6" fill="#38BDF8">WELCOME</text>
+    <line x1="138" y1="6" x2="236" y2="6" stroke="#8B5CF6" stroke-opacity="0.35" stroke-width="1" />
+  </g>
+
+  <g class="prism-float">
+    <path d="M 186 274 C 254 294, 372 272, 412 162" fill="none" stroke="url(#arc-hi-dark)" stroke-width="1.2" />
+    <polygon points="186,270 190,274 186,278 182,274" fill="#8B5CF6" />
+    <polygon points="412,158 416,162 412,166 408,162" fill="#38BDF8" />
+
+    <path d="M 278 264 C 288 202, 320 154, 386 134 C 378 190, 352 238, 304 274 Z"
+      fill="url(#wingA-hi-dark)" stroke="#8B5CF6" stroke-opacity="0.52" stroke-width="1.1" />
+    <path d="M 232 212 C 282 184, 344 182, 408 208 C 358 244, 302 260, 246 246 Z"
+      fill="url(#wingB-hi-dark)" stroke="#38BDF8" stroke-opacity="0.58" stroke-width="1.1" />
+
+    <polygon points="326,152 326,252 280,206" fill="url(#facetL-hi-dark)" />
+    <polygon points="326,152 372,204 326,252" fill="url(#facetR-hi-dark)" />
+    <polygon points="326,152 372,204 326,252 280,206" fill="none" stroke="#FFFFFF" stroke-opacity="0.42" stroke-width="1.1" />
+    <line x1="326" y1="152" x2="326" y2="252" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1" />
+    <polygon points="326,184 342,202 326,220 310,202" fill="#38BDF8" fill-opacity="0.22" stroke="#38BDF8" stroke-opacity="0.7" stroke-width="1" />
+  </g>
+
+  <text x="31" y="148" class="sans" font-size="68" font-weight="800" letter-spacing="-2.6" fill="none" stroke="url(#echo-hi-dark)" stroke-width="1.15">Yassine</text>
+  <text x="27" y="143" class="sans" font-size="68" font-weight="800" letter-spacing="-2.6" fill="url(#head-hi-dark)">Yassine</text>
+  <rect x="28" y="162" width="224" height="2.4" rx="1.2" fill="url(#sig-hi-dark)" class="trace-once" />
+
+  <g transform="translate(28, 304)">
+    <polygon points="4,0 8,4 4,8 0,4" fill="#8B5CF6" />
+    <text x="16" y="7.5" class="mono" font-size="10" font-weight="600" letter-spacing="2.4" fill="#A1A1AA">CODE · WEB · SYSTEMS</text>
+  </g>
+
+  <g transform="translate(384, 302)">
+    <rect x="0" y="3" width="16" height="2.2" rx="1" fill="#71717A" opacity="0.55" />
+    <rect x="20" y="3" width="10" height="2.2" rx="1" fill="#8B5CF6" opacity="0.8" />
+    <rect x="34" y="3" width="6" height="2.2" rx="1" fill="#38BDF8" />
+  </g>
+</svg>

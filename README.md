@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-intro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-intro-light.svg" /><img alt="Yassine" src="assets/hero-intro-dark.svg" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-poster-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-poster-light.svg" /><img alt="Welcome — Yassine" src="assets/hero-poster-dark.svg" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
 </p>
 
