@@ -1,10 +1,10 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-poster-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-poster-light.svg" /><img alt="Welcome — Yassine" src="assets/hero-poster-dark.svg" width="404" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/poster-art-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/poster-art-light.svg" /><img alt="Welcome — Yassine" src="assets/poster-art-dark.svg" width="404" /></picture>
   <picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-code-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/hero-code-light.svg" /><img alt="Technical Stack Specification" src="assets/hero-code-dark.svg" width="404" /></picture>
 </p>
 
 <p align="center">
-  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-email-light.svg" /><img alt="yassine.ceo@gmail.com" src="assets/btn-email-dark.svg" width="264" /></picture></a>
+  <a href="mailto:yassine.ceo@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-contact-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-contact-light.svg" /><img alt="Contact" src="assets/btn-contact-dark.svg" width="164" /></picture></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/yassine-ceo?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-github-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-github-light.svg" /><img alt="Repositories" src="assets/btn-github-dark.svg" width="186" /></picture></a>
 </p>

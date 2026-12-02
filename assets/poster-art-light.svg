@@ -68,6 +68,26 @@
       <stop offset="50%" stop-color="#0284C7" stop-opacity="0.75" />
       <stop offset="100%" stop-color="#6366F1" stop-opacity="0.45" />
     </linearGradient>
+    <linearGradient id="w-fill-hi-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" />
+      <stop offset="65%" stop-color="#6366F1" />
+      <stop offset="100%" stop-color="#09090B" />
+    </linearGradient>
+    <linearGradient id="w-stroke-hi-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.55" />
+    </linearGradient>
+    <linearGradient id="w-cut-hi-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.95" />
+      <stop offset="65%" stop-color="#6366F1" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="w-top-hi-light">
+      <rect x="0" y="0" width="448" height="65" />
+    </clipPath>
+    <clipPath id="w-bot-hi-light">
+      <rect x="0" y="67.5" width="448" height="45" />
+    </clipPath>
     <linearGradient id="psheen-hi-light" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#6366F1" stop-opacity="0" />
       <stop offset="50%" stop-color="#6366F1" stop-opacity="0.05" />
@@ -94,7 +114,7 @@
         50% { transform: translateY(-4px); }
       }
       .trace-once {
-        transform-origin: 28px 163px;
+        transform-origin: 28px 173px;
         will-change: transform, opacity;
         animation: drawLineOnce 1.05s cubic-bezier(0.16, 1, 0.3, 1) 0s 1 forwards;
       }
@@ -120,11 +140,9 @@
     <polygon points="180,2 372,2 192,338 22,338" fill="url(#ray1-hi-light)" />
     <polygon points="306,2 344,2 164,338 128,338" fill="url(#ray2-hi-light)" />
 
-    <g stroke="#E2E8F0" stroke-width="0.9" opacity="0.42" fill="none">
+    <g stroke="#E2E8F0" stroke-width="0.9" opacity="0.32" fill="none">
       <line x1="20" y1="2" x2="20" y2="338" />
       <line x1="428" y1="2" x2="428" y2="338" />
-      <line x1="2" y1="74" x2="446" y2="74" />
-      <line x1="2" y1="286" x2="446" y2="286" />
     </g>
 
     <rect x="0" y="2" width="180" height="2" fill="url(#beam-hi-light)" class="beam-top" />
@@ -132,43 +150,35 @@
   </g>
   <rect x="2" y="2" width="444" height="336" rx="18" fill="none" stroke="url(#rim-hi-light)" stroke-width="1.15" />
 
-  <g transform="translate(28, 42)">
-    <rect x="0" y="0" width="14" height="2.2" rx="1" fill="#0284C7" />
-    <rect x="0" y="5" width="9" height="2.2" rx="1" fill="#6366F1" />
-    <rect x="0" y="10" width="5" height="2.2" rx="1" fill="#64748B" />
-    <text x="24" y="10" class="mono" font-size="11.5" font-weight="700" letter-spacing="4.6" fill="#0284C7">WELCOME</text>
-    <line x1="138" y1="6" x2="236" y2="6" stroke="#6366F1" stroke-opacity="0.35" stroke-width="1" />
+  <g>
+    <g clip-path="url(#w-top-hi-light)">
+      <text x="39" y="82" class="sans" font-size="44" font-weight="800" letter-spacing="3.2" transform="skewX(-7)" fill="url(#w-fill-hi-light)">WELCOME</text>
+    </g>
+    <g clip-path="url(#w-bot-hi-light)">
+      <text x="43" y="82" class="sans" font-size="44" font-weight="800" letter-spacing="3.2" transform="skewX(-7)" fill="none" stroke="url(#w-stroke-hi-light)" stroke-width="1.35">WELCOME</text>
+    </g>
+    <rect x="20" y="65.6" width="296" height="1.3" fill="url(#w-cut-hi-light)" />
+    <polygon points="20,62.5 23.5,66.2 20,69.9 16.5,66.2" fill="#0284C7" />
   </g>
 
-  <g class="prism-float">
-    <path d="M 186 274 C 254 294, 372 272, 412 162" fill="none" stroke="url(#arc-hi-light)" stroke-width="1.2" />
-    <polygon points="186,270 190,274 186,278 182,274" fill="#6366F1" />
+  <g class="prism-float" transform="translate(0, 18)">
+    <path d="M 164 274 C 242 296, 368 274, 412 162" fill="none" stroke="url(#arc-hi-light)" stroke-width="1.25" />
+    <polygon points="164,270 168,274 164,278 160,274" fill="#6366F1" />
     <polygon points="412,158 416,162 412,166 408,162" fill="#0284C7" />
 
-    <path d="M 278 264 C 288 202, 320 154, 386 134 C 378 190, 352 238, 304 274 Z"
+    <path d="M 274 264 C 284 202, 318 152, 386 132 C 378 190, 350 238, 300 274 Z"
       fill="url(#wingA-hi-light)" stroke="#6366F1" stroke-opacity="0.52" stroke-width="1.1" />
-    <path d="M 232 212 C 282 184, 344 182, 408 208 C 358 244, 302 260, 246 246 Z"
+    <path d="M 228 212 C 280 184, 344 182, 410 208 C 360 246, 300 262, 242 246 Z"
       fill="url(#wingB-hi-light)" stroke="#0284C7" stroke-opacity="0.58" stroke-width="1.1" />
 
-    <polygon points="326,152 326,252 280,206" fill="url(#facetL-hi-light)" />
-    <polygon points="326,152 372,204 326,252" fill="url(#facetR-hi-light)" />
-    <polygon points="326,152 372,204 326,252 280,206" fill="none" stroke="#09090B" stroke-opacity="0.42" stroke-width="1.1" />
-    <line x1="326" y1="152" x2="326" y2="252" stroke="#09090B" stroke-opacity="0.28" stroke-width="1" />
-    <polygon points="326,184 342,202 326,220 310,202" fill="#0284C7" fill-opacity="0.22" stroke="#0284C7" stroke-opacity="0.7" stroke-width="1" />
+    <polygon points="324,150 324,252 276,204" fill="url(#facetL-hi-light)" />
+    <polygon points="324,150 372,202 324,252" fill="url(#facetR-hi-light)" />
+    <polygon points="324,150 372,202 324,252 276,204" fill="none" stroke="#09090B" stroke-opacity="0.45" stroke-width="1.1" />
+    <line x1="324" y1="150" x2="324" y2="252" stroke="#09090B" stroke-opacity="0.30" stroke-width="1" />
+    <polygon points="324,182 341,201 324,220 307,201" fill="#0284C7" fill-opacity="0.24" stroke="#0284C7" stroke-opacity="0.72" stroke-width="1" />
   </g>
 
-  <text x="31" y="148" class="sans" font-size="68" font-weight="800" letter-spacing="-2.6" fill="none" stroke="url(#echo-hi-light)" stroke-width="1.15">Yassine</text>
-  <text x="27" y="143" class="sans" font-size="68" font-weight="800" letter-spacing="-2.6" fill="url(#head-hi-light)">Yassine</text>
-  <rect x="28" y="162" width="224" height="2.4" rx="1.2" fill="url(#sig-hi-light)" class="trace-once" />
-
-  <g transform="translate(28, 304)">
-    <polygon points="4,0 8,4 4,8 0,4" fill="#6366F1" />
-    <text x="16" y="7.5" class="mono" font-size="10" font-weight="600" letter-spacing="2.4" fill="#475569">CODE · WEB · SYSTEMS</text>
-  </g>
-
-  <g transform="translate(384, 302)">
-    <rect x="0" y="3" width="16" height="2.2" rx="1" fill="#64748B" opacity="0.55" />
-    <rect x="20" y="3" width="10" height="2.2" rx="1" fill="#6366F1" opacity="0.8" />
-    <rect x="34" y="3" width="6" height="2.2" rx="1" fill="#0284C7" />
-  </g>
+  <text x="31" y="159" class="sans" font-size="70" font-weight="800" letter-spacing="-2.7" fill="none" stroke="url(#echo-hi-light)" stroke-width="1.2">Yassine</text>
+  <text x="27" y="154" class="sans" font-size="70" font-weight="800" letter-spacing="-2.7" fill="url(#head-hi-light)">Yassine</text>
+  <rect x="28" y="172" width="230" height="2.4" rx="1.2" fill="url(#sig-hi-light)" class="trace-once" />
 </svg>
